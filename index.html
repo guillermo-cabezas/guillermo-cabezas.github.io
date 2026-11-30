@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Guillermo Cabezas Lopez is a researcher at CARTIF Technology Centre interested in robotics, computer vision, and artificial intelligence."
+    />
+    <title>Guillermo Cabezas Lopez</title>
+    <style>
+      :root {
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #152532;
+        background: #f7f9fa;
+        font-synthesis: none;
+        text-rendering: optimizeLegibility;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-width: 320px;
+        margin: 0;
+        line-height: 1.65;
+      }
+
+      a { color: inherit; }
+      a:focus-visible { outline: 3px solid #137b6b; outline-offset: 4px; border-radius: 2px; }
+
+      .page {
+        max-width: 980px;
+        min-height: 100vh;
+        margin: 0 auto;
+        padding: 42px 44px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .topbar, .footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .mark {
+        width: 43px;
+        height: 43px;
+        display: grid;
+        place-items: center;
+        border: 1px solid #c7d8d5;
+        border-radius: 12px;
+        color: #0a665b;
+        font-size: .9rem;
+        font-weight: 760;
+        letter-spacing: -.04em;
+        text-decoration: none;
+      }
+
+      .topbar span {
+        color: #647581;
+        font-size: .88rem;
+        font-weight: 600;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+      }
+
+      main { padding: 108px 0 90px; }
+
+      .eyebrow {
+        margin: 0 0 22px;
+        color: #0b7565;
+        font-size: .91rem;
+        font-weight: 700;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        max-width: 800px;
+        margin: 0;
+        font-size: clamp(3.1rem, 7.5vw, 5.7rem);
+        font-weight: 760;
+        line-height: 1.02;
+        letter-spacing: -.072em;
+      }
+
+      .lead {
+        max-width: 700px;
+        margin: 36px 0 0;
+        color: #3c505d;
+        font-size: clamp(1.2rem, 2.1vw, 1.5rem);
+        line-height: 1.62;
+      }
+
+      .lead a {
+        color: #0a665b;
+        text-decoration-color: #9bc7be;
+        text-underline-offset: 4px;
+      }
+
+      .details {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+        gap: 66px;
+        max-width: 810px;
+        margin-top: 80px;
+        padding-top: 28px;
+        border-top: 1px solid #dbe4e6;
+      }
+
+      h2 {
+        margin: 0 0 11px;
+        color: #637681;
+        font-size: .82rem;
+        font-weight: 760;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+      }
+
+      .details p { margin: 0; color: #344854; font-size: 1.05rem; }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 11px;
+        margin-top: 40px;
+      }
+
+      .links a {
+        padding: 10px 17px;
+        border: 1px solid #cbd9dc;
+        border-radius: 999px;
+        background: #fff;
+        color: #1d3943;
+        font-size: .94rem;
+        font-weight: 630;
+        text-decoration: none;
+        transition: border-color .18s ease, background-color .18s ease, transform .18s ease;
+      }
+
+      .links a:hover {
+        border-color: #80b3a9;
+        background: #eaf5f1;
+        transform: translateY(-2px);
+      }
+
+      .footer {
+        margin-top: auto;
+        padding-top: 22px;
+        border-top: 1px solid #dbe4e6;
+        color: #6a7b84;
+        font-size: .86rem;
+      }
+
+      @media (max-width: 640px) {
+        .page { padding: 25px 24px; }
+        main { padding: 76px 0 70px; }
+        .lead { margin-top: 30px; }
+        .details { grid-template-columns: 1fr; gap: 30px; margin-top: 60px; }
+        .links { gap: 9px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .links a { transition: none; }
+      }
+
+      /* Expanded layout for a portrait and selected work. */
+      html { scroll-behavior: smooth; }
+      .page { max-width: 1080px; }
+      .topbar nav { display: flex; gap: 26px; }
+      .topbar nav a { color: #536773; font-size: .94rem; font-weight: 620; text-decoration: none; }
+      .topbar nav a:hover { color: #0a665b; }
+      main { padding: 100px 0 0; }
+      .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 310px); align-items: center; gap: 56px; }
+      h1 { font-size: clamp(3rem, 5.7vw, 5rem); }
+      .lead { margin-top: 28px; font-size: 1.18rem; }
+      .personal { margin: 17px 0 0; color: #60717b; font-size: 1.02rem; }
+      .links { margin-top: 28px; }
+      .portrait {
+        width: 100%; aspect-ratio: 4 / 5; position: relative; overflow: hidden;
+        display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 14px;
+        border: 1px solid #c6dcd8; border-radius: 28px;
+        background: radial-gradient(circle at 65% 22%, #f3faf7, transparent 40%), linear-gradient(145deg, #deeee9, #bfd8d2);
+        color: #456d66;
+      }
+      .portrait::before, .portrait::after { content: ""; position: absolute; border: 1px solid rgba(35, 108, 94, .16); border-radius: 50%; }
+      .portrait::before { width: 330px; height: 330px; left: -180px; top: -195px; }
+      .portrait::after { width: 420px; height: 420px; right: -270px; bottom: -260px; }
+      .portrait svg { width: 84px; height: 84px; opacity: .75; }
+      .portrait span { font-size: .85rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+      img.portrait { display: block; object-fit: cover; }
+      .section { margin-top: 110px; }
+      .section-heading { margin-bottom: 28px; }
+      .section-heading h2 { margin: 0; color: #152532; font-size: clamp(2rem, 3.2vw, 2.7rem); line-height: 1.2; letter-spacing: -.045em; text-transform: none; }
+      .section-heading p:last-child { max-width: 690px; margin: 10px 0 0; color: #5c6e79; font-size: 1.03rem; }
+      .work-list { display: grid; gap: 18px; }
+      .work-card {
+        display: grid; grid-template-columns: 228px minmax(0, 1fr); gap: 28px;
+        min-height: 185px; padding: 14px; border: 1px solid #dce6e7;
+        border-radius: 22px; background: #fff; box-shadow: 0 7px 25px rgba(15, 51, 57, .025);
+      }
+      .work-art {
+        position: relative; display: flex; flex-direction: column; justify-content: space-between;
+        min-height: 156px; overflow: hidden; padding: 21px; border-radius: 14px; color: #f8fffd;
+      }
+      .work-art::before, .work-art::after { content: ""; position: absolute; border: 1px solid rgba(255,255,255,.34); border-radius: 50%; }
+      .work-art::before { width: 230px; height: 230px; right: -104px; top: -72px; }
+      .work-art::after { width: 120px; height: 120px; right: 34px; bottom: -70px; }
+      .art-kicker, .work-art strong { z-index: 1; }
+      .art-kicker { font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .84; }
+      .work-art strong { font-size: 1.65rem; line-height: 1; letter-spacing: -.045em; }
+      .inperso { background: linear-gradient(145deg, #166b68, #0e434e); }
+      .arise { background: linear-gradient(145deg, #385995, #273e68); }
+      .guardianes { background: linear-gradient(145deg, #745c91, #473c6a); }
+      .autolog { background: linear-gradient(145deg, #a56939, #6e4837); }
+      .work-copy { align-self: center; padding: 5px 12px 5px 0; }
+      .work-type { margin: 0 0 3px; color: #0b7565; font-size: .76rem; font-weight: 760; letter-spacing: .1em; text-transform: uppercase; }
+      .work-copy h3 { margin: 0; font-size: 1.42rem; line-height: 1.3; letter-spacing: -.025em; }
+      .work-copy p:not(.work-type) { max-width: 630px; margin: 8px 0 12px; color: #4c606a; font-size: .98rem; line-height: 1.55; }
+      .work-copy a { color: #0a665b; font-size: .92rem; font-weight: 690; text-decoration-color: #9bc7be; text-underline-offset: 4px; }
+      .future { margin-top: 94px; }
+      .future-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .future-card { min-height: 168px; padding: 25px; border: 1px dashed #bdced0; border-radius: 20px; background: #f2f6f6; }
+      .future-card .work-type { color: #687c85; }
+      .future-card h3 { margin: 7px 0; font-size: 1.21rem; letter-spacing: -.02em; }
+      .future-card p:last-child { margin: 0; color: #637680; font-size: .95rem; }
+      .footer { margin-top: 106px; }
+      @media (max-width: 800px) {
+        .hero { grid-template-columns: minmax(0, 1fr) 220px; gap: 30px; }
+        h1 { font-size: clamp(2.6rem, 6vw, 3.8rem); }
+        .work-card { grid-template-columns: 190px minmax(0, 1fr); gap: 20px; }
+      }
+      @media (max-width: 640px) {
+        main { padding-top: 70px; }
+        .hero { grid-template-columns: 1fr; gap: 38px; }
+        h1 { font-size: clamp(2.65rem, 9vw, 3.5rem); }
+        .lead { font-size: 1.12rem; }
+        .portrait { max-width: 270px; }
+        .section { margin-top: 78px; }
+        .work-card { grid-template-columns: 1fr; gap: 15px; }
+        .work-art { min-height: 150px; }
+        .work-copy { padding: 0 7px 7px; }
+        .future { margin-top: 74px; }
+        .future-grid { grid-template-columns: 1fr; }
+        .footer { margin-top: 80px; }
+      }
+      @media (max-width: 380px) {
+        .topbar nav { gap: 15px; }
+        .footer span:last-child { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="mark" href="#main" aria-label="Go to introduction">GC</a>
+        <nav aria-label="Main navigation">
+          <a href="#research">Research</a>
+          <a href="#projects">Projects</a>
+        </nav>
+      </header>
+
+      <main id="main">
+        <section class="hero" aria-labelledby="name-heading">
+          <div>
+            <p class="eyebrow">Researcher at CARTIF</p>
+            <h1 id="name-heading">Guillermo Cabezas Lopez.</h1>
+            <p class="lead">
+              I work with robotics, computer vision, and artificial intelligence at
+              <a href="https://www.cartif.es/" target="_blank" rel="noopener noreferrer">CARTIF Technology Centre</a>.
+              I’ve contributed to European and national research projects.
+            </p>
+            <p class="personal">Outside work, I enjoy home lab projects and 3D printing.</p>
+            <nav class="links" aria-label="Profiles">
+              <a href="https://github.com/guillermo-cabezas" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://orcid.org/0009-0003-4547-3178" target="_blank" rel="noopener noreferrer">ORCID</a>
+              <a href="https://es.linkedin.com/in/guillermocabezaslopez" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </nav>
+          </div>
+          <!-- Replace this element with an <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Guillermo Cabezas Lopez"> when ready. -->
+          <div class="portrait" role="img" aria-label="Portrait photo placeholder">
+            <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
+              <circle cx="50" cy="34" r="18" stroke="currentColor" stroke-width="3" />
+              <path d="M17 87c3-19 16-29 33-29s30 10 33 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+            </svg>
+            <span>Your photo</span>
+          </div>
+        </section>
+
+        <section class="section future" id="research" aria-labelledby="research-heading">
+          <div class="section-heading">
+            <p class="eyebrow">More to share</p>
+            <h2 id="research-heading">Research</h2>
+          </div>
+          <article class="future-card">
+            <p class="work-type">Coming later</p>
+            <h3>Research and publications</h3>
+            <p>Paper pages and code will be linked here when they are ready to share.</p>
+          </article>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">Selected work</p>
+            <h2 id="projects-heading">Projects</h2>
+            <p>Public research and development projects I’ve worked on at CARTIF.</p>
+          </div>
+          <div class="work-list">
+            <article class="work-card">
+              <div class="work-art inperso" aria-hidden="true"><span class="art-kicker">Building renovation</span><strong>INPERSO</strong></div>
+              <div class="work-copy">
+                <p class="work-type">Research project</p>
+                <h3>INPERSO</h3>
+                <p>Sustainable building renovation combining industrialised construction, digital tools, and robotic 3D printing of façades.</p>
+                <a href="https://www.cartif.es/inperso/" target="_blank" rel="noopener noreferrer">Project overview at CARTIF</a>
+              </div>
+            </article>
+            <article class="work-card">
+              <div class="work-art arise" aria-hidden="true"><span class="art-kicker">Human–robot interaction</span><strong>ARISE</strong></div>
+              <div class="work-copy">
+                <p class="work-type">Research project</p>
+                <h3>ARISE</h3>
+                <p>Open-source tools and experiments to advance human-centred collaboration between people and industrial robots.</p>
+                <a href="https://www.cartif.es/arise/" target="_blank" rel="noopener noreferrer">Project overview at CARTIF</a>
+              </div>
+            </article>
+            <article class="work-card">
+              <div class="work-art guardianes" aria-hidden="true"><span class="art-kicker">Artificial intelligence</span><strong>GUARDIANES</strong></div>
+              <div class="work-copy">
+                <p class="work-type">Research network</p>
+                <h3>GUARDIANES</h3>
+                <p>A Spanish research network exploring AI for the inspection, recognition, and verification of scenes in security and defence contexts.</p>
+                <a href="https://www.cartif.es/guardianes/" target="_blank" rel="noopener noreferrer">Project overview at CARTIF</a>
+              </div>
+            </article>
+            <article class="work-card">
+              <div class="work-art autolog" aria-hidden="true"><span class="art-kicker">Intelligent logistics</span><strong>AUTOLOG</strong></div>
+              <div class="work-copy">
+                <p class="work-type">Research project</p>
+                <h3>AUTOLOG</h3>
+                <p>Robotics, computer vision, and AI applied to autonomous vehicles and more efficient logistics operations.</p>
+                <a href="https://www.cartif.es/autolog/" target="_blank" rel="noopener noreferrer">Project overview at CARTIF</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section future" id="more-projects" aria-labelledby="more-projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">More to share</p>
+            <h2 id="more-projects-heading">More projects</h2>
+          </div>
+          <article class="future-card">
+            <p class="work-type">Coming later</p>
+            <h3>Other projects</h3>
+            <p>Additional projects will be added here when they become public.</p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Guillermo Cabezas Lopez</span>
+        <span>Robotics · Vision · AI</span>
+      </footer>
+    </div>
+  </body>
+</html>
