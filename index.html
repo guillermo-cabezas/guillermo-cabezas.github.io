@@ -235,10 +235,17 @@
       }
       @media (max-width: 640px) {
         main { padding-top: 70px; }
-        .hero { grid-template-columns: 1fr; gap: 38px; }
+        /* Promote the text blocks so the portrait can sit between the name and bio. */
+        .hero { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+        .hero > div:first-child { display: contents; }
+        .hero .eyebrow { order: 0; }
+        .hero h1 { order: 1; }
+        .hero .portrait { order: 2; max-width: 270px; margin-top: 30px; }
+        .hero .lead { order: 3; margin-top: 30px; }
+        .hero .personal { order: 4; }
+        .hero .links { order: 5; }
         h1 { font-size: clamp(2.65rem, 9vw, 3.5rem); }
         .lead { font-size: 1.12rem; }
-        .portrait { max-width: 270px; }
         .section { margin-top: 78px; }
         .work-card { grid-template-columns: 1fr; gap: 15px; }
         .work-art { min-height: 150px; }
@@ -267,34 +274,26 @@
       <main id="main">
         <section class="hero" aria-labelledby="name-heading">
           <div>
-            <p class="eyebrow">Researcher at CARTIF</p>
+            <p class="eyebrow">Researcher for robotics and Artificial Intelligence</p>
             <h1 id="name-heading">Guillermo Cabezas Lopez.</h1>
             <p class="lead">
-              I work with robotics, computer vision, and artificial intelligence at
-              <a href="https://www.cartif.es/" target="_blank" rel="noopener noreferrer">CARTIF Technology Centre</a>.
-              I’ve contributed to European and national research projects.
+              I am a researcher at <a href="https://www.cartif.es/" target="_blank" rel="noopener noreferrer">CARTIF Technology Centre</a>, working on robotics, computer vision, and artificial intelligence. I have contributed to European and national R&D projects involving human–robot collaboration, robotic construction, intelligent logistics, and visual perception. I am especially interested in helping robots understand changing environments and work effectively alongside people.
             </p>
-            <p class="personal">Outside work, I enjoy home lab projects and 3D printing.</p>
+            <p class="personal">Outside work, I enjoy tinkering with home lab setups and experimenting with 3D printing. Side projects give me room to try ideas, build things, and keep learning through hands-on work.</p>
             <nav class="links" aria-label="Profiles">
               <a href="https://github.com/guillermo-cabezas" target="_blank" rel="noopener noreferrer">GitHub</a>
               <a href="https://orcid.org/0009-0003-4547-3178" target="_blank" rel="noopener noreferrer">ORCID</a>
               <a href="https://es.linkedin.com/in/guillermocabezaslopez" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </nav>
           </div>
-          <!-- Replace this element with an <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Guillermo Cabezas Lopez"> when ready. -->
-          <div class="portrait" role="img" aria-label="Portrait photo placeholder">
-            <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
-              <circle cx="50" cy="34" r="18" stroke="currentColor" stroke-width="3" />
-              <path d="M17 87c3-19 16-29 33-29s30 10 33 29" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
-            </svg>
-            <span>Your photo</span>
-          </div>
+          <img class="portrait" src="portrait.jpg" alt="Portrait of Guillermo Cabezas Lopez" />
         </section>
 
         <section class="section future" id="research" aria-labelledby="research-heading">
           <div class="section-heading">
             <p class="eyebrow">More to share</p>
             <h2 id="research-heading">Research</h2>
+            <p>Here is the list of public research papers I have authored or co-authored:</p>
           </div>
           <article class="future-card">
             <p class="work-type">Coming later</p>
@@ -307,7 +306,7 @@
           <div class="section-heading">
             <p class="eyebrow">Selected work</p>
             <h2 id="projects-heading">Projects</h2>
-            <p>Public research and development projects I’ve worked on at CARTIF.</p>
+            <p>Public research and development projects I have worked on at CARTIF.</p>
           </div>
           <div class="work-list">
             <article class="work-card">
@@ -353,6 +352,7 @@
           <div class="section-heading">
             <p class="eyebrow">More to share</p>
             <h2 id="more-projects-heading">More projects</h2>
+            <p>Other projects I like working on in my free time.</p>
           </div>
           <article class="future-card">
             <p class="work-type">Coming later</p>
